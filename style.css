@@ -253,6 +253,13 @@ footer span { color: var(--wine); }
   .details { gap: 15px; }
 }
 
+@media (max-width: 699px) {
+  .invitation { width: 100%; min-height: 460px; }
+  .envelope { width: min(92vw, 390px); }
+  .invitation-card { width: min(94vw, 390px); min-height: 460px; padding: 32px 28px 28px; }
+  .invitation.is-open .invitation-card { transform: translate(-50%, -50%) scale(1.04); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
